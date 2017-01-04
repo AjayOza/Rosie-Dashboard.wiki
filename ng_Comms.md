@@ -13,6 +13,6 @@ Tested here:
 [Plunk 1](https://plnkr.co/edit/3jxytjbNpg4Z7gSaof23?p=catalogue)
 [Plunk 2](https://plnkr.co/edit/lfyKrA3VOD9jNYuck0SD?p=preview)
 
-Kanban (projects: \**ngComm) will have to be stopped. Now try \**ngComm2
+Kanban (projects: \*\*ngComm) will have to be stopped. Now try \*\*ngComm2
 
 
