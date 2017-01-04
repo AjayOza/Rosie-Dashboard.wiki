@@ -13,6 +13,10 @@ Tested here:
 [Plunk 1](https://plnkr.co/edit/3jxytjbNpg4Z7gSaof23?p=catalogue)
 [Plunk 2](https://plnkr.co/edit/lfyKrA3VOD9jNYuck0SD?p=preview)
 
+Difficulties were that the two-way binding required complex coding with event monitoring and possible need for watches. Downside is that code becomes less re-usable. Using an injection method (not fully tested) would have required too many files which would be difficult to manage.
+
 Kanban (projects: \*\*ngComm) will have to be stopped. Now try \*\*ngComm2
+
+The new model is to have all of the data accessed manipulated in a single controller of a component which has all of the html in a single template (separate file).
 
 
